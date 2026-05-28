@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORKÄRŸM · Factoria tecnològica de software</title>
+  <meta name="description" content="NORKÄRŸM és una factoria tecnològica que crea, opera i escala productes propis: la plataforma KÄRŸ, Bolet OS, VergerOS, apps a mida i experiències digitals. Software seriós des del primer dia." />
+  <meta name="theme-color" content="#07070d" />
+  <meta name="author" content="NORKÄRŸM" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NORKÄRŸM · Factoria tecnològica de software" />
+  <meta property="og:description" content="Creem, operem i escalem productes propis de software, dades i IA aplicada, mantenint sempre la propietat intel·lectual dins de l'empresa." />
+  <meta property="og:locale" content="ca_ES" />
+  <meta property="og:image" content="assets/img/logo.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/img/logo.svg" />
+
+  <!-- Tipografia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Fons decoratiu -->
+  <div class="bg-fx" aria-hidden="true">
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <a href="#contingut" class="btn btn--ghost" style="position:absolute;left:-9999px;top:0;z-index:200" onfocus="this.style.left='16px';this.style.top='16px'" onblur="this.style.left='-9999px'">Salta al contingut</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="container">
+      <a href="#" class="brand" aria-label="NORKÄRŸM · inici">
+        <img src="assets/img/logo.svg" alt="" width="38" height="38" />
+        <span class="name">NORKÄRŸM</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegació principal">
+        <a href="#ecosistema">Ecosistema</a>
+        <a href="#productes">Productes</a>
+        <a href="#metode">Mètode</a>
+        <a href="#empresa">Empresa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contacte" class="btn btn--primary">Parlem-ne</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Obre el menú" aria-expanded="false" aria-controls="navMobile">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú mòbil -->
+  <nav class="nav-mobile" id="navMobile" aria-label="Navegació mòbil">
+    <a href="#ecosistema">Ecosistema</a>
+    <a href="#productes">Productes</a>
+    <a href="#metode">Mètode</a>
+    <a href="#empresa">Empresa</a>
+    <a href="#contacte" class="btn btn--primary">Parlem-ne</a>
+  </nav>
+
+  <main id="contingut">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow reveal"><span class="dot"></span> Factoria tecnològica</span>
+          <h1 class="reveal" style="--delay:60ms">
+            Construïm <span class="gradient-text">software seriós</span> des del primer dia.
+          </h1>
+          <p class="lead reveal" style="--delay:120ms">
+            NORKÄRŸM crea, opera i escala productes propis de software, dades i
+            intel·ligència artificial aplicada. Un sol ecosistema —KÄRŸ, Bolet OS,
+            VergerOS, apps a mida i experiències digitals— amb la propietat
+            intel·lectual sempre dins de casa.
+          </p>
+          <div class="hero-cta reveal" style="--delay:180ms">
+            <a href="#ecosistema" class="btn btn--primary btn--lg">
+              Descobreix l'ecosistema
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#contacte" class="btn btn--ghost btn--lg">Parla amb nosaltres</a>
+          </div>
+          <div class="hero-stats reveal" style="--delay:240ms">
+            <div class="stat"><div class="num gradient-text">5</div><div class="lbl">línies de producte</div></div>
+            <div class="stat"><div class="num gradient-text">100%</div><div class="lbl">propietat intel·lectual pròpia</div></div>
+            <div class="stat"><div class="num gradient-text">IA</div><div class="lbl">+ automatització al nucli</div></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay:200ms">
+          <div class="terminal" aria-hidden="true">
+            <div class="terminal-bar">
+              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+              <span class="title">norkarym — zsh</span>
+            </div>
+            <div class="terminal-body" id="term"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRINCIPI (marquee) ===================== -->
+    <section class="principle" aria-label="Principi rector">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>Propietat intel·lectual ordenada</span>
+          <span>Producció estable</span>
+          <span>Traçabilitat</span>
+          <span>Seguretat des del disseny</span>
+          <span>Automatització intel·ligent</span>
+          <span>Documentació viva</span>
+          <span>Propietat intel·lectual ordenada</span>
+          <span>Producció estable</span>
+          <span>Traçabilitat</span>
+          <span>Seguretat des del disseny</span>
+          <span>Automatització intel·ligent</span>
+          <span>Documentació viva</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ECOSISTEMA / PRODUCTES ===================== -->
+    <section class="section" id="ecosistema">
+      <div class="container">
+        <div class="section-head" id="productes">
+          <span class="eyebrow reveal"><span class="dot"></span> Ecosistema</span>
+          <h2 class="reveal" style="--delay:60ms">Un paraigua, <span class="gradient-text">múltiples productes</span></h2>
+          <p class="reveal" style="--delay:120ms">
+            NORKÄRŸM funciona com a marca i base tècnica de totes les seves línies.
+            Productes propis i serveis a mida que comparteixen arquitectura,
+            seguretat i un mateix estàndard de qualitat.
+          </p>
+        </div>
+
+        <div class="eco-grid">
+          <!-- KÄRŸ -->
+          <article class="product product--feature reveal" style="--accent:linear-gradient(135deg,#8a6dbe,#4e63e6)">
+            <span class="tag"><span class="status-dot build"></span> En evolució</span>
+            <div class="glyph"><span class="gradient-text">K</span></div>
+            <h3>KÄRŸ <span class="sub">Plataforma SaaS modular</span></h3>
+            <p>
+              El nucli operatiu de l'ecosistema: gestiona organitzacions, usuaris,
+              apps, permisos i mètriques en un entorn multi-organització. Permet
+              instal·lar, revocar, monitoritzar i comercialitzar aplicacions
+              pròpies o exclusives, amb control d'accés i auditoria de sèrie.
+            </p>
+            <div class="meta"><span class="status-dot build"></span> Refactorització i creixement funcional</div>
+          </article>
+
+          <!-- Bolet OS -->
+          <article class="product product--feature reveal" style="--delay:80ms;--accent:linear-gradient(135deg,#f2933e,#d76d7e)">
+            <span class="tag"><span class="status-dot live"></span> Pipeline actiu</span>
+            <div class="glyph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#e7b48f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16 0Z"/><path d="M12 13v7"/><path d="M9 20h6"/></svg>
+            </div>
+            <h3>Bolet OS <span class="sub">SIG predictiu micològic</span></h3>
+            <p>
+              Modelitza la idoneïtat de fructificació de bolets a Catalunya cel·la
+              a cel·la, creuant meteorologia recent, ecologia del terreny i
+              estacionalitat de cada espècie. Un backend científic diari alimenta
+              un mapa interactiu ràpid i contextual.
+            </p>
+            <div class="meta"><span class="status-dot live"></span> Backend científic + frontend cartogràfic</div>
+          </article>
+
+          <!-- VergerOS -->
+          <article class="product reveal" style="--accent:linear-gradient(135deg,#4e63e6,#8a6dbe)">
+            <span class="tag"><span class="status-dot plan"></span> Per fases</span>
+            <div class="glyph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#9fb0f0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 6-7 6-11a6 6 0 0 0-12 0c0 4 2 8 6 11Z"/><path d="M12 11v11"/></svg>
+            </div>
+            <h3>VergerOS <span class="sub">IoT · Edge</span></h3>
+            <p>
+              Arquitectura digital per a un hort regeneratiu 4.0: cloud, capa edge
+              i dispositius (sensors, RPi, ESP32). Robust, offline-first i segur,
+              amb un principi clar: la IA suggereix, però mai controla el hardware
+              directament.
+            </p>
+            <div class="meta"><span class="status-dot plan"></span> Arquitectura definida · desplegament per fases</div>
+          </article>
+
+          <!-- Apps a mida -->
+          <article class="product reveal" style="--delay:80ms;--accent:linear-gradient(135deg,#d76d7e,#8a6dbe)">
+            <span class="tag"><span class="status-dot build"></span> Servei actiu</span>
+            <div class="glyph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#e0a0ad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <h3>Apps a mida <span class="sub">Productes per a clients</span></h3>
+            <p>
+              Aplicacions exclusives per a clients Premium i projectes específics,
+              integrades dins el model KÄRŸ. Prestem servei i llicenciem l'ús sense
+              cedir mai el control del codi ni de les dades.
+            </p>
+            <div class="meta"><span class="status-dot build"></span> Integració al model KÄRŸ</div>
+          </article>
+
+          <!-- Gaming -->
+          <article class="product reveal" style="--delay:160ms;--accent:linear-gradient(135deg,#f2933e,#4e63e6)">
+            <span class="tag"><span class="status-dot soon"></span> Línia futura</span>
+            <div class="glyph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#cbb6e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="5"/><path d="M7 12h2M8 11v2"/><circle cx="15.5" cy="11" r=".6" fill="#cbb6e6"/><circle cx="17.5" cy="13" r=".6" fill="#cbb6e6"/></svg>
+            </div>
+            <h3>Gaming <span class="sub">Experiències digitals</span></h3>
+            <p>
+              Una línia oberta per explorar videojocs, gamificació, experiències
+              interactives i avatars. El terreny de joc per a la creativitat
+              tècnica de NORKÄRŸM.
+            </p>
+            <div class="meta"><span class="status-dot soon"></span> Exploració i recerca</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VALORS ===================== -->
+    <section class="section" id="valors">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><span class="dot"></span> Per què NORKÄRŸM</span>
+          <h2 class="reveal" style="--delay:60ms">Una manera <span class="gradient-text">seriosa</span> de fer software</h2>
+          <p class="reveal" style="--delay:120ms">
+            No improvisem. Cada producte es construeix amb els mateixos principis
+            d'enginyeria, seguretat i traçabilitat des del primer commit.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Propietat intel·lectual pròpia</h3>
+            <p>El codi, els algorismes, les dades i la marca són de NORKÄRŸM. Llicenciem l'ús o prestem servei; mai cedim el control.</p>
+          </article>
+          <article class="card reveal" style="--delay:60ms">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></div>
+            <h3>Qualitat tècnica</h3>
+            <p>Pull Requests obligatoris, tests automàtics, CI/CD i revisió de seguretat abans de cada desplegament.</p>
+          </article>
+          <article class="card reveal" style="--delay:120ms">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v1a3 3 0 0 0-3 3 3 3 0 0 0 0 6 3 3 0 0 0 3 3v1a3 3 0 0 0 6 0v-1a3 3 0 0 0 3-3 3 3 0 0 0 0-6 3 3 0 0 0-3-3V5a3 3 0 0 0-3-3Z"/></svg></div>
+            <h3>IA + automatització</h3>
+            <p>Agents que ajuden a desenvolupar, revisar i documentar. La IA suggereix; el criteri tècnic sempre decideix.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div>
+            <h3>Documentació viva</h3>
+            <p>Cada producte té context tècnic, context de negoci, arquitectura i guia d'operació, sempre actualitzats.</p>
+          </article>
+          <article class="card reveal" style="--delay:60ms">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+            <h3>Seguretat des del disseny</h3>
+            <p>Control d'accés, permisos mínims, secrets ben gestionats, auditoria i còpies de seguretat des de l'origen.</p>
+          </article>
+          <article class="card reveal" style="--delay:120ms">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+            <h3>Producció estable</h3>
+            <p>La branca <code>main</code> és producció: protegida, amb previews i releases controlades. Res es trenca en obert.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MÈTODE ===================== -->
+    <section class="section" id="metode">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal"><span class="dot"></span> Com treballem</span>
+          <h2 class="reveal" style="--delay:60ms">Un flux <span class="gradient-text">agèntic</span> i controlat</h2>
+          <p class="reveal" style="--delay:120ms">
+            Combinem entorn local, GitHub, IA i agents especialitzats. Cada projecte
+            té dos contextos —tècnic i de negoci— i cada canvi passa per un control
+            de qualitat abans d'arribar a producció.
+          </p>
+        </div>
+
+        <div class="method-wrap">
+          <div class="steps">
+            <div class="step reveal"><div class="n">1</div><div><h4>Doble context</h4><p>Context tècnic (arquitectura i eines) i context de negoci (objectius i fluxos) per a cada producte.</p></div></div>
+            <div class="step reveal" style="--delay:60ms"><div class="n">2</div><div><h4>Superagent</h4><p>Divideix el projecte en tasques i branques, i les reparteix entre agents especialitzats.</p></div></div>
+            <div class="step reveal" style="--delay:120ms"><div class="n">3</div><div><h4>Agents especialitzats</h4><p>Frontend, Backend, Testing i Release Manager treballen cadascun en el seu àmbit.</p></div></div>
+            <div class="step reveal" style="--delay:180ms"><div class="n">4</div><div><h4>Pull Request + preview</h4><p>Cada canvi s'obre en PR amb un canal de preview per revisar abans de fusionar.</p></div></div>
+            <div class="step reveal" style="--delay:240ms"><div class="n">5</div><div><h4>Merge en verd → deploy</h4><p>Només es fusiona amb el CI en verd. El desplegament a producció és automàtic i controlat.</p></div></div>
+          </div>
+
+          <aside class="method-aside reveal" style="--delay:120ms">
+            <span class="badge"><span class="pulse"></span> Quality gate</span>
+            <h3>Res arriba a producció sense passar el filtre</h3>
+            <p>Abans de cada PR o desplegament, tot el codi supera un control de qualitat automàtic:</p>
+            <ul class="gate-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Lint i format de codi</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Typecheck estàtic</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Tests automàtics</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Build complet</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Revisió de seguretat</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EMPRESA ===================== -->
+    <section class="section" id="empresa">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal"><span class="dot"></span> L'empresa</span>
+          <h2 class="reveal" style="--delay:60ms">Una factoria tecnològica que crea <span class="gradient-text">productes propis</span></h2>
+          <p class="reveal" style="--delay:120ms">
+            NORKÄRŸM dissenya, desenvolupa i opera software útil, robust i
+            comercialitzable. Treballem amb fluxos moderns d'IA, automatització i
+            documentació tècnica per crear productes propis i prestar serveis sense
+            perdre mai el control del codi, la marca ni l'estratègia.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="vm-card reveal">
+            <div class="kicker">Visió</div>
+            <h3>Una factoria de productes d'alt valor</h3>
+            <p>Convertir NORKÄRŸM en una factoria capaç de crear productes propis —SaaS, dades, IA aplicada, automatització i experiències digitals— mantenint la propietat intel·lectual dins de l'empresa.</p>
+          </article>
+          <article class="vm-card reveal" style="--delay:80ms">
+            <div class="kicker">Missió</div>
+            <h3>Software robust, segur i ben documentat</h3>
+            <p>Dissenyar i desenvolupar software amb fluxos moderns d'IA, desplegament segur i documentació viva, capaç de crear productes propis i de prestar serveis a tercers amb garanties.</p>
+          </article>
+        </div>
+
+        <!-- Roadmap -->
+        <div class="section-head reveal" style="margin-top:80px">
+          <span class="eyebrow"><span class="dot"></span> Full de ruta</span>
+          <h2 style="margin-top:18px">D'una idea ordenada a una empresa que <span class="gradient-text">escala</span></h2>
+        </div>
+        <div class="roadmap">
+          <div class="phase active reveal"><span class="node"></span><div class="ph">Fase A</div><h4>Fundació</h4><p>Ordenació, repositoris i documentació mare per producte.</p></div>
+          <div class="phase active reveal" style="--delay:60ms"><span class="node"></span><div class="ph">Fase B</div><h4>MVPs</h4><p>KÄRŸ estable, Bolet OS demostrable i VergerOS amb MVP edge.</p></div>
+          <div class="phase reveal" style="--delay:120ms"><span class="node"></span><div class="ph">Fase C</div><h4>Beta i pilots</h4><p>Primers clients, validació de preus i contractes.</p></div>
+          <div class="phase reveal" style="--delay:180ms"><span class="node"></span><div class="ph">Fase D</div><h4>Productització</h4><p>Plans, onboarding, suport, mètriques i marketplace.</p></div>
+          <div class="phase reveal" style="--delay:240ms"><span class="node"></span><div class="ph">Fase E</div><h4>Creixement</h4><p>Estructura escalable, partners i productes verticals.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTE ===================== -->
+    <section class="section" id="contacte">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta-grid">
+            <div>
+              <h2>Parlem del teu <span class="gradient-text">projecte</span></h2>
+              <p>Tens una idea, un projecte a mida o vols conèixer de prop l'ecosistema NORKÄRŸM? Escriu-nos i et responem.</p>
+              <div class="cta-direct">
+                <a class="cta-mail" href="mailto:norki10@norkarym.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                  norki10@norkarym.com
+                </a>
+              </div>
+            </div>
+
+            <form class="form" id="contactForm" novalidate>
+              <div class="field">
+                <label for="cf-name">Nom</label>
+                <input type="text" id="cf-name" name="name" placeholder="El teu nom" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="cf-email">Correu</label>
+                <input type="email" id="cf-email" name="email" placeholder="tu@empresa.com" required autocomplete="email" />
+              </div>
+              <div class="field">
+                <label for="cf-msg">Missatge</label>
+                <textarea id="cf-msg" name="message" placeholder="Explica'ns breument la teva idea o projecte…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary">
+                Envia el missatge
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand">
+            <img src="assets/img/logo.svg" alt="" width="38" height="38" />
+            <span class="name">NORKÄRŸM</span>
+          </a>
+          <p>Factoria tecnològica de software, dades i IA aplicada. Creem, operem i escalem productes propis amb la propietat intel·lectual sempre dins de casa.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Ecosistema</h5>
+          <ul>
+            <li><a href="#productes">KÄRŸ</a></li>
+            <li><a href="#productes">Bolet OS</a></li>
+            <li><a href="#productes">VergerOS</a></li>
+            <li><a href="#productes">Apps a mida</a></li>
+            <li><a href="#productes">Gaming</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Empresa</h5>
+          <ul>
+            <li><a href="#empresa">Visió i missió</a></li>
+            <li><a href="#metode">Mètode</a></li>
+            <li><a href="#valors">Valors</a></li>
+            <li><a href="#contacte">Contacte</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contacte</h5>
+          <ul>
+            <li><a href="mailto:norki10@norkarym.com">norki10@norkarym.com</a></li>
+            <li><a href="https://norkarym.com">norkarym.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> NORKÄRŸM · Tots els drets reservats.</span>
+        <span class="made">Fet amb <span class="heart">●</span> a Catalunya</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
